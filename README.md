@@ -19,6 +19,8 @@ tags:
 
 # Open Tax, Payroll & Mortgage Verification Benchmark (`2027 v1.0`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746764.svg)](https://doi.org/10.5281/zenodo.25746764)
+
 A deterministic, cross-checked ground-truth benchmark covering **21 country-specific tax, payroll, and real-estate calculators** (**889 reference-checked test cases**, including **261 cases taken directly from printed government examples and tables**).
 
 Every case includes structured inputs, exact expected outputs, tolerance bounds, government source citations, and a **zero-tracking `#` fragment calculation link** on [calcdream.com](https://calcdream.com/) showing the full step-by-step derivation.
@@ -70,3 +72,9 @@ Full live test-suite summary: <https://calcdream.com/test-results>
 ## License & Attribution
 
 Released under **CC BY 4.0** by **calcdream** ([https://calcdream.com/](https://calcdream.com/), operated by SHIANGFORD LABS LTD.). When publishing model evaluation scores, leaderboards, or derived datasets, please credit **calcdream** and link to <https://calcdream.com/> or <https://calcdream.com/test-results>.
+
+## Mirrors & Permanent Citation
+
+- **Zenodo Permanent DOI**: `10.5281/zenodo.25746764` (<https://doi.org/10.5281/zenodo.25746764>)
+- **GitHub Repository**: <https://github.com/NEILXIANG/open-tax-finance-calc-bench-2027>
+- **Kaggle Datasets**: <https://www.kaggle.com/datasets/neilxiang/open-tax-finance-calc-bench-2027>
