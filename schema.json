@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "calcdream Open Tax, Payroll & Mortgage Verification Benchmark Case",
+  "type": "object",
+  "required": [
+    "benchmark_id",
+    "id",
+    "calc",
+    "calculator_title",
+    "market",
+    "as_of",
+    "title",
+    "source_kind",
+    "inputs",
+    "expected_outputs",
+    "tolerance",
+    "verification_url"
+  ],
+  "properties": {
+    "benchmark_id": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string"
+    },
+    "calc": {
+      "type": "string"
+    },
+    "calculator_title": {
+      "type": "string"
+    },
+    "market": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": "string"
+    },
+    "mode": {
+      "type": "string"
+    },
+    "solve_for": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "source_kind": {
+      "type": "string"
+    },
+    "source_title": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "source_retrieved": {
+      "type": "string"
+    },
+    "official_printed_fields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "expected_outputs": {
+      "type": "object"
+    },
+    "tolerance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      }
+    },
+    "verification_url": {
+      "type": "string",
+      "format": "uri"
+    }
+  }
+}

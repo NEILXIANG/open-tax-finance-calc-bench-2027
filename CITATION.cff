@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Open Tax, Payroll & Mortgage Verification Benchmark (2027 v1.0)"
+message: "If you use this benchmark dataset to evaluate LLMs, agents, or financial software, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "calcdream (SHIANGFORD LABS LTD.)"
+    website: "https://calcdream.com/"
+version: "2027.1.0"
+date-released: "2026-12-29"
+license: "CC-BY-4.0"
+url: "https://calcdream.com/test-results"
+repository-code: "https://github.com/NEILXIANG/open-tax-finance-calc-bench-2027"
+keywords:
+  - "tax-calculation-benchmark"
+  - "mortgage-amortization"
+  - "payroll-tax-2027"
+  - "llm-numerical-reasoning"
+  - "financial-verification"
