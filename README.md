@@ -78,3 +78,4 @@ Released under **CC BY 4.0** by **calcdream** ([https://calcdream.com/](https://
 - **Zenodo Permanent DOI**: `10.5281/zenodo.25746764` (<https://doi.org/10.5281/zenodo.25746764>)
 - **GitHub Repository**: <https://github.com/NEILXIANG/open-tax-finance-calc-bench-2027>
 - **Kaggle Datasets**: <https://www.kaggle.com/datasets/neilxiang/open-tax-finance-calc-bench-2027>
+- **Hugging Face Datasets**: <https://huggingface.co/datasets/neilxiang/open-tax-finance-calc-bench-2027>
